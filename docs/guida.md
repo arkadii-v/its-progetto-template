@@ -159,6 +159,7 @@ Sul telefono deve stare nello schermo. Non cambiare altro.
 | Non vedi le modifiche nel browser | Hai salvato? Premi Ctrl + F5 |
 | Su `main` manca il tuo lavoro | Hai fatto il merge? Poi **Sync Changes** |
 | Il modello non risponde più | Cambia modello, oppure lavora con un compagno |
+| Il sito online mostra ancora la versione vecchia | Aspetta due minuti, poi premi Ctrl + F5 |
 | Sei fermo da 10 minuti | Chiedi a un compagno, poi al docente |
 
 **Segnala bene un errore all'agente:**
