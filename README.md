@@ -1,23 +1,49 @@
-# Il mio progetto
+# Nome del progetto
 
-Una frase che spiega cosa fa il progetto.
+> Una frase: che cosa fa il sito e per chi è.
+
+<!-- Stai iniziando? Apri docs/guida.md: ti dice che cosa fare, tappa per tappa. -->
+
+**Sito online:** (tappa 4: qui metti il link)
+
+<!-- Tappa 6: salva una schermata in img/schermata.png e togli questa riga e quella sotto.
+![Schermata del sito](img/schermata.png)
+-->
+
+## Che cosa fa
+
+- (Requisito 1)
+- (Requisito 2)
+- (Requisito 3)
 
 ## Come si usa
 
-Apri `index.html` nel browser.
+Apri il sito online, oppure scarica il progetto e apri `index.html` nel browser. Non serve installare niente.
 
-## File del progetto
+## Struttura
 
 | File | A cosa serve |
 |---|---|
-| `AGENTS.md` | Le regole per l'agente |
-| `index.html` | La pagina: il contenuto |
-| `style.css` | Lo stile: colori, caratteri, spazi |
+| `index.html` | Il contenuto della pagina |
+| `style.css` | Lo stile: colori, caratteri, spazi, telefono |
 | `script.js` | Il comportamento: cosa succede quando clicchi |
-| `docs/brief.md` | Cosa costruisco e perché |
-| `docs/requirements.md` | I 3 requisiti del progetto |
-| `.gitignore` | I file che Git non deve salvare |
+| `img/` | Foto e icone |
+| `AGENTS.md` | Le regole per l'agente |
+| `docs/guida.md` | Che cosa fare, tappa per tappa |
+| `docs/brief.md` | L'idea: che cosa, per chi, perché |
+| `docs/spec.md` | I tre requisiti e come provarli |
+| `docs/piano.md` | Le sette tappe del progetto |
+| `docs/diario.md` | Come ho lavorato con l'agente |
+| `docs/presentazione.md` | La traccia per la presentazione |
 
-## Sito online
+## Come ho lavorato con l'AI
 
-(Lezione 9: qui metti il link del sito e uno screenshot.)
+(Tappa 6: due o tre frasi. Che cosa ha fatto l'agente? Che cosa hai deciso, controllato o corretto tu?)
+
+## Crediti
+
+Foto, icone e altri materiali che non ho fatto io.
+
+| File | Autore | Fonte | Licenza |
+|---|---|---|---|
+| (img/esempio.webp) | (nome) | (link alla pagina) | (per esempio CC0) |

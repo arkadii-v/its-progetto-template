@@ -1,15 +1,19 @@
-# Brief del progetto
+# Brief: l'idea
 
-(Lo scrivi nella lezione 6. Esempio tra parentesi.)
+(Tappa 2. Scrivi al posto delle parentesi. L'esempio è il sito di un rifugio di montagna.)
 
 ## Che cosa costruisco
-(Un quiz di 5 domande sulla storia di Roma.)
+
+(Il sito di un rifugio inventato nelle Dolomiti.)
 
 ## Per chi
-(Per i miei compagni di classe.)
+
+(Per chi dorme in rifugio e vuole scegliere una camminata per domani.)
 
 ## Perché
-(Per ripassare in modo divertente.)
+
+(Per confrontare i percorsi e preparare la giornata in due minuti.)
 
 ## Tipo di progetto
-(Sito web — oppure Arduino in Wokwi.)
+
+Sito web: HTML, CSS e JavaScript, senza server.
