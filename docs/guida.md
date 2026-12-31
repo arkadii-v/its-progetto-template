@@ -19,10 +19,12 @@ Tieni aperto questo file mentre lavori. Qui trovi **come** si fa. In [piano.md](
 ## Tappa 1 · Idea e repository
 
 1. Scegli un'idea con **tre cose** che l'utente vede o fa. Niente login, pagamenti o dati personali.
-2. Sulla pagina del modello clicca **Use this template** → **Create a new repository**.
-3. Nome: lettere minuscole e trattini, per esempio `rifugio-meridiana`. Scegli **Public**.
-4. In VS Code: **Source Control** → **Clone Repository** → **Clone from GitHub**.
-5. In `docs/brief.md` scrivi il nome del progetto. Fai il commit `Inizio il progetto`, poi **Sync Changes**.
+2. **Nascondi la tua email.** Su github.com: la tua foto → **Settings** → **Emails** → attiva **Keep my email addresses private**. Fallo prima di creare il repository: il primo commit lo scrive GitHub, e la tua email diventa pubblica.
+3. Sulla pagina del modello clicca **Use this template** → **Create a new repository**.
+4. Nome: lettere minuscole e trattini, per esempio `rifugio-meridiana`. Scegli **Public**.
+5. In VS Code: **Source Control** → **Clone Repository** → **Clone from GitHub**.
+6. Nel terminale: `git config user.email`. Vedi un indirizzo che finisce con `noreply.github.com`? Se vedi la tua email, chiedi al docente.
+7. In `docs/brief.md` scrivi il nome del progetto. Fai il commit `Inizio il progetto`, poi **Sync Changes**.
 
 **Hai finito quando:** su github.com vedi il tuo commit.
 
